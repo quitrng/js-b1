@@ -20,7 +20,6 @@ function getGreetingText(hour) {
 
 function showGreeting(greetingText, userName) {
   greeting.innerHTML = greetingText + " " + userName + "!";
-  enterName.innerHTML = "Change your name";
 }
 
 enterName.onclick = function() {
