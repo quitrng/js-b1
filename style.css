@@ -1,0 +1,33 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #eeeeee;
+}
+
+.card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  border-radius: 15px;
+  color: rgb(0, 0, 0);
+  background-color: #ffffff;
+  box-shadow: 0 5px 7px #98a09a;
+}
+
+button {
+  width: 150px;
+  height: 40px;
+  border-radius: 15px;
+  background-color: #b8f157;
+}
